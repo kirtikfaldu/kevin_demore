@@ -1,0 +1,591 @@
+/* 🌐 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🖋 Typography */
+body {
+  font-family: "Inter", "Poppins", "Roboto", sans-serif;
+  background-color: #ffffff;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* 🔳 Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333 !important;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Buttons */
+.btn-primary {
+  font-weight: 600;
+  padding: 10px 26px;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 80px 0;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* Hero Images */
+.hero-section img {
+  border-radius: 10px;
+  object-fit: cover;
+  width: 100%;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 4px 12px;
+}
+
+.partners-logos {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.partners-logos img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+  transform: scale(1.08);
+}
+.user-stack {
+  display: flex;
+  align-items: center;
+}
+
+.user-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #fff;  /* white border for clean effect */
+  margin-left: -12px;       /* images overlap here */
+  object-fit: cover;
+}
+
+.user-img:first-child {
+  margin-left: 0;
+}
+.custom-btn {
+  background:  #1EADFF!important;
+  color: #fff !important;
+  border: none !important;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.custom-btn:hover {
+  opacity: 0.9;
+}
+.service-box {
+  background: #F9F8F6;
+  padding: 18px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between; /* left text - right arrow */
+  align-items: center;
+  transition: 0.3s ease-in-out;
+}
+
+.service-box .icon {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1EADFF;
+}
+
+.service-box:hover {
+  background: #eef3f6;
+  transform: translateY(-3px);
+}
+
+a.btn-custom {
+  background-color: #1EADFF;
+  color: white;
+  border: none;
+  border-radius: 33%;
+  padding: 10px 30px;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+a.btn-custom:hover {
+  background-color: #17a2cc; /* slightly darker on hover */
+  color: white;
+}
+.services-section {
+  padding: 60px 0;
+  background: #f8f9fa;
+}
+
+.services-section h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.services-section p.section-subtitle {
+  color: #6c757d;
+  margin-bottom: 40px;
+}
+.overlap-box {
+  background: #FFFAEB;
+  padding: 30px;
+  border-radius: 12px;
+  margin-right: -80px;
+  position: relative;
+  z-index: 10;
+  
+}
+
+.services-card {
+  padding: 30px;
+  background: #fff;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #eee;
+}
+.show-more-btn {
+  background-color: #1EADFF;
+  border: none;
+  padding: 12px 28px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.show-more-btn:hover {
+  background-color: #0c8ed6;
+}
+
+
+.services-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.services-card h5 {
+  font-weight: 600;
+}
+
+.services-card p {
+  color: #6c757d;
+  margin-top: 10px;
+}
+.counter-section img {
+  width: 60px;
+}
+
+.counter-section {
+  padding: 60px 0;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.counter-number {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.counter-title {
+  color: #bfbfbf;
+  font-size: 16px;
+}
+/* ============================
+   GLOBAL SPACING & UTILITIES
+   ============================ */
+   section {
+    scroll-margin-top: 80px;
+  }
+  
+  /* Shadow smooth */
+  .shadow-sm {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .shadow-sm:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* ============================
+     TEAM SECTION
+     ============================ */
+  .team-card img {
+    border: 4px solid #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease-in-out;
+  }
+  
+  .team-card:hover img {
+    transform: scale(1.07);
+  }
+  
+  .team-card h5 {
+    font-size: 18px;
+  }
+  
+  .team-card p {
+    font-size: 14px;
+  }
+  
+  /* Swiper Navigation */
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: #000 !important;
+    background: #fff;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  .swiper-button-next:after,
+  .swiper-button-prev:after {
+    font-size: 16px !important;
+  }
+  
+  /* ============================
+     TESTIMONIALS SECTION
+     ============================ */
+/* TestimonialsSection.css */
+
+/* Section background like screenshot (very dark) */
+.testimonials-section {
+  background: #fff; /* near black */
+  color: #e6eef6;
+  min-height: 420px;
+}
+
+/* Left column styling */
+.left-col h2 {
+  color: #0b2233; /* dark-blue used in screenshot heading (adjust if needed) */
+  color: #081826; /* fallback */
+  font-size: 2rem;
+  line-height: 1.05;
+  margin-bottom: 0.6rem;
+  color: #0c2230;
+}
+
+/* But ensure body text is lighter for readability on dark bg */
+.left-col p {
+  color: rgba(255,255,255,0.65);
+  max-width: 320px;
+}
+
+/* Contact button */
+.contact-btn {
+  background: linear-gradient(90deg,#1fb6ff,#0aa6ff);
+  border: none;
+  border-radius: 30px;
+  padding: 0.6rem 1.25rem;
+  box-shadow: 0 6px 18px rgba(10,166,255,0.14);
+}
+
+/* Grid: create 3 columns and stagger using margin-top */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* Card base */
+.testimonial-card {
+  border-radius: 14px;
+  box-shadow: 0 6px 30px rgba(2,8,23,0.6);
+  border: 1px solid rgba(255,255,255,0.06);
+  overflow: hidden;
+}
+
+/* Light cream / off-white card (screenshot) */
+.card-cream {
+  background: #fff8ea;
+  color: #0b2130;
+  border: none;
+}
+
+/* Slightly different style for dark/light contrast */
+.card-light {
+  background: rgba(7,12,20,0.9);
+  color: rgba(255,255,255,0.9);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Quote styling */
+.quote {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  min-height: 92px;
+}
+
+/* Avatar */
+.avatar {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(0,0,0,0.05);
+}
+
+/* role text */
+.role {
+  font-size: 0.85rem;
+}
+
+/* Stagger effect for a masonry feel — tweak margins for desired look */
+.testimonials-grid .testimonial-card:nth-child(3n+1) {
+  margin-top: 20px;
+  
+}
+
+.testimonials-grid .testimonial-card:nth-child(3n+2) {
+  margin-top: 0px;
+  background: #FFFAEB;
+}
+.testimonials-grid .testimonial-card:nth-child(3n) {
+  margin-top: 40px;
+  background: #FFFAEB;
+}
+.testimonials-grid .testimonial-card.testimonial-card:nth-child(4n) {
+  margin-top: 40px;
+  background: #FFFAEB;
+}
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    gap: 20px;
+  }
+  .left-col {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .left-col h2 {
+    font-size: 1.5rem;
+  }
+}
+
+  
+/* InsightsSection.css */
+
+/* Make the left image fill its column height */
+.insights-left-card .card-img {
+  height: 100%;
+  object-fit: cover;
+}
+.spinning-arrow {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Right top image */
+.insights-right-top .card-img {
+  height: 300px; /* fixed height, adjust as needed */
+  object-fit: cover;
+}
+
+/* Right bottom cards container */
+.insights-right-bottom {
+  display: flex;
+  gap: 1rem; /* spacing between cards */
+  flex-wrap: wrap; /* stack on small screens */
+}
+
+/* Each bottom card */
+.insights-right-bottom .card {
+  flex: 1 1 48%; /* two cards side by side on large screens */
+  min-width: 250px; /* ensures responsive stacking */
+}
+.team-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card h5 {
+  margin-bottom: 4px;
+}
+
+.team-card p {
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  color: #0d6efd;
+}
+
+/* ARROWS */
+.arrow-btn {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: none;
+  font-size: 20px;
+  background: #0d6efd;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.arrow-btn:hover {
+  background: #0b5ed7;
+}
+
+/* BACKGROUND */
+.team-section-bg {
+  background: linear-gradient(135deg, #eef3ff, #ffffff);
+}
+
+.footer-section {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+/* Newsletter */
+.footer-desc {
+  max-width: 480px;
+}
+
+.newsletter-form .footer-input {
+  background: #2a2a2a;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1rem;
+  color: #fff;
+  width: 240px;
+}
+
+.footer-input::placeholder {
+  color: #aaa;
+}
+
+.subscribe-btn {
+  margin-left: 10px;
+  border-radius: 25px;
+  background: #1fa0ff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  color: #bcbcbc;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-links li:hover {
+  color: #1fa0ff;
+  transition: 0.3s;
+}
+
+/* Contact Info */
+.footer-contact {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-contact li {
+  color: #bcbcbc;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+/* Social Icons */
+.social-icon {
+  width: 38px;
+  height: 38px;
+  background: #2a2a2a;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #1fa0ff;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .newsletter-form {
+    width: 100%;
+  }
+
+  .footer-input {
+    width: 100%;
+  }
+}  
